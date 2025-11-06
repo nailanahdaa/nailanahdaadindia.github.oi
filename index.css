@@ -1,0 +1,295 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #fafafa;
+  color: #333;
+}
+/* ==== COVER / BANNER SECTION ==== */
+.cover {
+  position: relative;
+  width: 100%;
+  height: 220px;              /* tinggi pas, gak terlalu panjang */
+  overflow: hidden;
+}
+
+.banner {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;          /* gambar pas di kotak */
+  object-position: center;    /* biar fokus tengah */
+  display: block;
+  border-bottom: 4px solid #f79321;
+}
+
+/* ==== TEKS DI ATAS BANNER ==== */
+.cover-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+.cover-text h1 {
+  font-size: 28px;   /* ukuran pas */
+  margin-bottom: 5px;
+}
+
+.cover-text p {
+  font-size: 16px;
+}
+
+nav {
+  background-color: #0b0805;
+  text-align: center;
+  padding: 10px 0;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  color: #ffb703;
+}
+
+main {
+  width: 70%;
+  display: inline-block;
+  padding: 20px;
+  vertical-align: top;
+}
+
+.sidebar {
+  width: 25%;
+  display: inline-block;
+  vertical-align: top;
+  background: #fff3cd;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* ======= GALERI ======= */
+.gallery-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px 0;
+}
+
+.gallery-card {
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden; /* gambar tetap di dalam kotak */
+  width: 250px;
+  height: 250px; /* biar kotak proporsional */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* gambar penuh tapi tetap rapi */
+  display: block;
+}
+
+
+/* FORM */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+}
+
+input, textarea, button {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background-color: #ffb703;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #fb8500;
+}
+
+/* SECTIONS */
+.section {
+  display: none;
+}
+
+.section.active {
+  display: block;
+}
+/* ===== CONTACT SECTION ===== */
+.contact-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+  padding: 40px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.contact-form, .contact-info {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 45%;
+  min-width: 300px;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.contact-form input, .contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.contact-form button {
+  background-color: #4a2c2a;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #f4b400;
+  color: #333;
+}
+
+.contact-info h3 {
+  margin-bottom: 15px;
+  color: #4a2c2a;
+}
+.deskripsi {
+  background-image: url(images/banner_arunika2.jpg);
+  background-size: cover;        /* Gambar menyesuaikan ukuran elemen */
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;                   /* ✅ Jangan pakai 2000px */
+  height: 2000px;;
+  padding: 40px;                 /* Ruang isi */
+  box-sizing: border-box;        /* Biar padding dihitung dalam lebar total */
+}
+.artikel {
+  background: #fff;
+  margin: 20px auto;
+  padding: 25px;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.artikel h2 {
+  color: #fc8b21;
+}
+
+.artikel a {
+  color: #0b0805;
+  text-decoration: none;
+}
+
+.artikel a:hover {
+  text-decoration: underline;
+}
+/* Banner penuh layar */
+.cover img.banner {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Grid produk rapi */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 40px;
+}
+.product-card {
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden; /* 🔥 penting! agar gambar gak keluar dari card */
+  width: 250px;
+  text-align: center;
+  margin: 20px;
+  padding-bottom: 15px;
+}
+.product-card img {
+  width: 100%;          /* Biar gambar pas lebar kotak */
+  height: 200px;        /* Semua gambar tinggi sama */
+  object-fit: cover;    /* Potong gambar biar pas tanpa gepeng */
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  display: block;       /* Hilangkan celah bawah gambar */
+}
+
+
+/* Biar footer gak nutup konten */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #fefaf3;
+}
+
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 50px;
+}
+
+
+
